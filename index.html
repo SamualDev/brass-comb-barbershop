@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Brass Comb | Huntington Barbershop Demo</title>
+  <meta name="description" content="Demo barbershop website for The Brass Comb, a fictional shop in Huntington, Long Island.">
+  <meta property="og:title" content="The Brass Comb | Huntington Barbershop">
+  <meta property="og:description" content="Cuts, beard work, and a simple booking request.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">The Brass Comb</a>
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#team">Team</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#book">Book</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top">
+      <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1600&q=70" alt="Barber trimming a client's hair" width="1600" height="1000">
+      <div class="hero-copy">
+        <p class="eyebrow">Huntington village</p>
+        <h1>The Brass Comb</h1>
+        <p>Classic cuts, hot towels, and a chair that still feels like the neighborhood shop.</p>
+        <a class="button" href="#book">Book a chair</a>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-inner">
+        <h2>Services</h2>
+        <p class="lead">Walk-ins are welcome when a chair is open. Sample prices for this demo.</p>
+        <div class="service-list">
+          <div class="service-row"><div><strong>Classic cut</strong><p>Consultation, cut, and style.</p></div><div class="price">$38</div></div>
+          <div class="service-row"><div><strong>Skin fade</strong><p>Tight blend with a straight razor finish.</p></div><div class="price">$45</div></div>
+          <div class="service-row"><div><strong>Beard trim</strong><p>Shape, line-up, and beard oil.</p></div><div class="price">$22</div></div>
+          <div class="service-row"><div><strong>Cut + beard</strong><p>The full Brass Comb visit.</p></div><div class="price">$58</div></div>
+          <div class="service-row"><div><strong>Hot towel shave</strong><p>Straight razor and warm towels.</p></div><div class="price">$40</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="team">
+      <div class="section-inner">
+        <h2>The chairs</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=70" alt="Portrait of barber Marco Ellis" width="800" height="800" loading="lazy">
+            <h3>Marco Ellis</h3>
+            <p>Owner. Fades, classic tapers, and first-day school cuts.</p>
+          </article>
+          <article class="team-card">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=70" alt="Portrait of barber Jonah Hale" width="800" height="800" loading="lazy">
+            <h3>Jonah Hale</h3>
+            <p>Beard work and hot towel shaves.</p>
+          </article>
+          <article class="team-card">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=70" alt="Portrait of stylist Andre Cole" width="800" height="800" loading="lazy">
+            <h3>Andre Cole</h3>
+            <p>Texture, longer cuts, and gray blending.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Need a chair this week?</h2>
+      <p>Send a request and we will text back with open times.</p>
+      <a class="button" href="#book">Request a booking</a>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="section-inner">
+        <h2>Shop gallery</h2>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=800&q=70" alt="Barbershop interior with chairs and mirrors" width="800" height="600" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=800&q=70" alt="Barber using clippers on a fade" width="800" height="600" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=800&q=70" alt="Close-up of a fresh haircut" width="800" height="600" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="section-inner">
+        <h2>Reviews</h2>
+        <div class="review-grid">
+          <blockquote class="review-card"><p>“Marco still remembers how I like the sides. That is rare.”</p><footer>— Chris P., Huntington</footer></blockquote>
+          <blockquote class="review-card"><p>“Took my son for his first real cut. Patient, quick, and no tears.”</p><footer>— Alicia M., Cold Spring Harbor</footer></blockquote>
+          <blockquote class="review-card"><p>“Best beard line-up I have had on the North Shore.”</p><footer>— Nate W., Northport</footer></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="hours">
+      <div class="section-inner split">
+        <div class="panel">
+          <h2>Hours</h2>
+          <p>118 New York Avenue<br>Huntington, NY 11743<br><a href="tel:+16315550193">Call The Brass Comb at (631) 555-0193</a></p>
+          <table class="hours-table">
+            <caption>Shop hours</caption>
+            <tr><th scope="row">Tuesday–Friday</th><td>9:00 a.m. – 7:00 p.m.</td></tr>
+            <tr><th scope="row">Saturday</th><td>8:00 a.m. – 5:00 p.m.</td></tr>
+            <tr><th scope="row">Sunday–Monday</th><td>Closed</td></tr>
+          </table>
+        </div>
+        <div class="panel" id="book">
+          <h2>Book a chair</h2>
+          <p>Demo form only. No real appointment is created.</p>
+          <div class="error-summary" id="error-summary" hidden tabindex="-1" role="alert">
+            <h3>Please fix these problems</h3>
+            <ul id="error-list"></ul>
+          </div>
+          <form id="booking-form" novalidate>
+            <label for="book-name">Name (required)</label>
+            <input id="book-name" name="book-name" type="text" required autocomplete="name" aria-describedby="book-name-error">
+            <p class="field-error" id="book-name-error" hidden></p>
+            <label for="book-phone">Phone (required)</label>
+            <input id="book-phone" name="book-phone" type="tel" required autocomplete="tel" aria-describedby="book-phone-hint book-phone-error">
+            <p class="field-hint" id="book-phone-hint">Example: 631-555-0100</p>
+            <p class="field-error" id="book-phone-error" hidden></p>
+            <label for="book-service">Service (required)</label>
+            <select id="book-service" name="book-service" required aria-describedby="book-service-error">
+              <option value="">Choose a service</option>
+              <option>Classic cut</option>
+              <option>Skin fade</option>
+              <option>Cut + beard</option>
+            </select>
+            <p class="field-error" id="book-service-error" hidden></p>
+            <button class="button" type="submit">Send booking request</button>
+          </form>
+          <p class="form-success" id="form-success" hidden tabindex="-1">Thanks. This demo did not book a real chair, but a live shop site would follow up by text.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>The Brass Comb · Fictional demo business</p>
+    <p>Demo site by Samual Moore</p>
+    <p><a href="https://samual-moore-portfolio.example">Back to portfolio</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
